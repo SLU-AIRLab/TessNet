@@ -102,6 +102,10 @@
   footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;font-size:13.5px;color:var(--muted)}
   footer a{color:var(--muted)}
 
+  .qr{margin:22px auto 0;width:max-content;text-align:center}
+  .qr img{display:block;width:120px;height:120px;margin:0 auto}
+  .qr figcaption{margin-top:2px;font-size:12.5px}
+  @media (max-width:760px){.qr{display:none}}
   @media (max-width:760px){
     .stats,.cards,.two,.grid2{grid-template-columns:1fr}
     header.hero{padding-top:40px}
@@ -139,6 +143,11 @@
     <span class="btn soon">Video <small>soon</small></span>
     <span class="btn soon">Poster <small>soon</small></span>
   </div>
+
+  <figure class="qr">
+    <img src="static/img/qr_tessnet.svg" width="120" height="120" alt="QR code for https://slu-airlab.github.io/TessNet/">
+    <figcaption>Scan to open this page</figcaption>
+  </figure>
 
   <figure class="teaser">
     <div class="car" id="car" tabindex="0" aria-label="Qualitative comparisons on GoPro">
