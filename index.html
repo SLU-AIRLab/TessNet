@@ -102,10 +102,14 @@
   footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;font-size:13.5px;color:var(--muted)}
   footer a{color:var(--muted)}
 
-  .qr{margin:22px auto 0;width:max-content;text-align:center}
+  .ack{display:flex;align-items:center;gap:32px}
+  .ack>div{flex:1}
+  .ack h2{text-align:left;margin-bottom:8px}
+  .ack p{margin:0;font-size:15px;color:var(--muted)}
+  .qr{flex:none;text-align:center}
   .qr img{display:block;width:120px;height:120px;margin:0 auto}
   .qr figcaption{margin-top:2px;font-size:12.5px}
-  @media (max-width:760px){.qr{display:none}}
+  @media (max-width:760px){.qr{display:none}.ack h2,.ack p{text-align:center}}
   @media (max-width:760px){
     .stats,.cards,.two,.grid2{grid-template-columns:1fr}
     header.hero{padding-top:40px}
@@ -143,11 +147,6 @@
     <span class="btn soon">Video <small>soon</small></span>
     <span class="btn soon">Poster <small>soon</small></span>
   </div>
-
-  <figure class="qr">
-    <img src="static/img/qr_tessnet.svg" width="120" height="120" alt="QR code for https://slu-airlab.github.io/TessNet/">
-    <figcaption>Scan to open this page</figcaption>
-  </figure>
 
   <figure class="teaser">
     <div class="car" id="car" tabindex="0" aria-label="Qualitative comparisons on GoPro">
@@ -287,9 +286,15 @@
 </section>
 
 <section>
-  <div class="wrap narrow center">
-    <h2 style="font-size:22px">Acknowledgments</h2>
-    <p style="font-size:15px;color:var(--muted)">This research used the TGI RAILs advanced compute and data resource, supported by the National Science Foundation (Award OAC-2232860) and the Taylor Geospatial Institute.</p>
+  <div class="wrap narrow ack">
+    <div>
+      <h2 style="font-size:22px">Acknowledgments</h2>
+      <p>This research used the TGI RAILs advanced compute and data resource, supported by the National Science Foundation (Award OAC-2232860) and the Taylor Geospatial Institute.</p>
+    </div>
+    <figure class="qr">
+      <img src="static/img/qr_tessnet.svg" width="120" height="120" alt="QR code for https://slu-airlab.github.io/TessNet/">
+      <figcaption>Scan to open this page</figcaption>
+    </figure>
   </div>
 </section>
 
